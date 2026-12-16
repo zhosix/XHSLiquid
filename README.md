@@ -12,6 +12,7 @@ GitHub：**https://github.com/zhosix/XHSLiquid** · Copyright © 2026 zhosix
 ## 已验证
 
 - 小红书 **9.59（9590838）arm64**：iOS 27.0.1 真机验证通过，无崩溃。
+- 小红书 **9.59.1（9591806）arm64**：已适配特征码（与 9.59 共用同一套规则），待真机验证。
 - 其他版本：若启动后日志出现 `MISS` 或标记 `complete=false`，需按该版本更新 `patterns/patterns.json`。
 
 ## 注入与使用

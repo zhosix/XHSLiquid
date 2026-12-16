@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source": "小红书 9.59 (9590838) arm64 discover",
+  "source": "小红书 9.59 (9590838) / 9.59.1 (9591806) arm64 discover",
   "windowBefore": 10,
   "windowAfter": 5,
   "siteIndex": 10,
@@ -8,7 +8,6 @@
   "sites": [
     {
       "name": "useLiquidGlass",
-      "expectedAddress": "0x10f81de1c",
       "words": [
         "0x910043fd",
         "0xaa0003f3",
@@ -31,24 +30,23 @@
         "0xffffffff",
         "0xffffffff",
         "0x00000000",
+        "0xffc003ff",
+        "0xffffffff",
+        "0x00000000",
+        "0xffffffff",
+        "0xffffffff",
         "0xffffffff",
         "0xffffffff",
         "0x00000000",
-        "0xffffffff",
-        "0xffffffff",
-        "0xffffffff",
-        "0xffffffff",
         "0x00000000",
         "0x00000000",
-        "0x00000000",
-        "0xffffffff",
+        "0xffc003ff",
         "0x00000000",
         "0x00000000"
       ]
     },
     {
       "name": "viewIsAppearing",
-      "expectedAddress": "0x106af64d0",
       "words": [
         "0xf940a901",
         "0x910003e0",
@@ -68,7 +66,7 @@
         "0x94477c50"
       ],
       "masks": [
-        "0xffffffff",
+        "0xffc003ff",
         "0xffffffff",
         "0x00000000",
         "0xffffffff",
@@ -88,7 +86,6 @@
     },
     {
       "name": "selectedContentController",
-      "expectedAddress": "0x10f823a5c",
       "words": [
         "0xf945c908",
         "0x8b080280",
@@ -128,7 +125,6 @@
     },
     {
       "name": "setPublishLongPress",
-      "expectedAddress": "0x10f82302c",
       "words": [
         "0x9470f3b4",
         "0x17ffffc4",
@@ -168,7 +164,6 @@
     },
     {
       "name": "adapterActivateHelper",
-      "expectedAddress": "0x10f824a38",
       "words": [
         "0xa9035ff8",
         "0xa90457f6",
@@ -208,7 +203,6 @@
     },
     {
       "name": "adapterActivate",
-      "expectedAddress": "0x10f826210",
       "words": [
         "0xaa0003f5",
         "0x9487d05d",
@@ -248,7 +242,6 @@
     },
     {
       "name": "refreshAppearance",
-      "expectedAddress": "0x10f8263e0",
       "words": [
         "0xd280001c",
         "0xd2800019",
@@ -281,14 +274,13 @@
         "0x00000000",
         "0x00000000",
         "0x00000000",
-        "0xffffffff",
+        "0xffc003ff",
         "0x00000000",
         "0x00000000"
       ]
     },
     {
       "name": "forwardingTarget",
-      "expectedAddress": "0x10f82b6e4",
       "words": [
         "0xaa1603e0",
         "0x9470cca7",

@@ -7,7 +7,7 @@
 #define XHSBypassInfo_h
 
 #define XHS_BYPASS_NAME        @"XHSLiquid"
-#define XHS_BYPASS_VERSION     @"1.0.0"
+#define XHS_BYPASS_VERSION     @"1.0.1"
 #define XHS_BYPASS_AUTHOR      @"zhosix"
 #define XHS_BYPASS_COPYRIGHT   @"Copyright © 2026 zhosix"
 #define XHS_BYPASS_QQ_GROUP    @"1045595997"

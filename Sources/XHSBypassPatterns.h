@@ -16,7 +16,7 @@ static const XHSBypassWord kXHSBypassWords_useLiquidGlass[] = {
     { 0x910043fd, 0xffffffff },
     { 0xaa0003f3, 0xffffffff },
     { 0xb002d6a8, 0x00000000 },
-    { 0xb9836914, 0xffffffff },
+    { 0xb9836914, 0xffc003ff },
     { 0xf8746800, 0xffffffff },
     { 0xb5000360, 0x00000000 },
     { 0x52800040, 0xffffffff },
@@ -26,13 +26,13 @@ static const XHSBypassWord kXHSBypassWords_useLiquidGlass[] = {
     { 0x946d4a19, 0x00000000 },
     { 0x34000140, 0x00000000 },
     { 0xb002d368, 0x00000000 },
-    { 0xf9451500, 0xffffffff },
+    { 0xf9451500, 0xffc003ff },
     { 0x947a15ad, 0x00000000 },
     { 0x340000c0, 0x00000000 },
 };
 
 static const XHSBypassWord kXHSBypassWords_viewIsAppearing[] = {
-    { 0xf940a901, 0xffffffff },
+    { 0xf940a901, 0xffc003ff },
     { 0x910003e0, 0xffffffff },
     { 0x94487794, 0x00000000 },
     { 0xaa1303e0, 0xffffffff },
@@ -140,7 +140,7 @@ static const XHSBypassWord kXHSBypassWords_refreshAppearance[] = {
     { 0x946d28a8, 0x00000000 },
     { 0x34000980, 0x00000000 },
     { 0x9002d328, 0x00000000 },
-    { 0xf9451500, 0xffffffff },
+    { 0xf9451500, 0xffc003ff },
     { 0x9470e155, 0x00000000 },
     { 0x9479f43b, 0x00000000 },
 };

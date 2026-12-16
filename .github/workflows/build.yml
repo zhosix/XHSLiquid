@@ -27,7 +27,7 @@ jobs:
           VERSION="${GITHUB_REF_NAME#v}"
           gh release create "$GITHUB_REF_NAME" dist/XHSLiquid.dylib \
             --title "XHSLiquid ${VERSION}" \
-            --notes "小红书液态玻璃版本检查绕过插件（独立 dylib）。仅用于自己的无加密测试副本；注入后需连同 App 一起重新签名。" \
+            --notes "小红书液态玻璃版本检查绕过插件（独立 dylib）。已适配 9.59（9590838）/ 9.59.1（9591806）。仅用于自己的无加密测试副本；注入后需连同 App 一起重新签名。" \
             --draft
           shasum -a 256 dist/XHSLiquid.dylib
 

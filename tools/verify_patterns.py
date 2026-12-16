@@ -55,7 +55,8 @@ def match(pat, data, text, site_idx, site_off):
         if off < 0 or off + 4 > t_size:
             return False
         cur = struct.unpack_from("<I", data, t_off + off)[0]
-        if int(m, 16) and cur != int(w, 16):
+        mask = int(m, 16)
+        if mask and (cur & mask) != (int(w, 16) & mask):
             return False
     return True
 
