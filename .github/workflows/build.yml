@@ -1,0 +1,38 @@
+name: build
+
+# push main → 只出 artifact；push v* tag → 额外创建 GitHub Release 并附带 dylib。
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  dylib:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build XHSLiquid.dylib
+        run: CODESIGN_IDENTITY=- tools/build.sh
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" dist/XHSLiquid.dylib \
+            --title "XHSLiquid ${VERSION}" \
+            --notes "小红书液态玻璃版本检查绕过插件（独立 dylib）。仅用于自己的无加密测试副本；注入后需连同 App 一起重新签名。" \
+            --draft
+          shasum -a 256 dist/XHSLiquid.dylib
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: XHSLiquid-${{ github.run_number }}
+          path: dist/XHSLiquid.dylib
+          retention-days: 90

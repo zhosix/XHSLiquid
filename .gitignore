@@ -1,0 +1,7 @@
+# 构建产物
+build/
+dist/
+*.dylib
+__pycache__/
+*.pyc
+.DS_Store
